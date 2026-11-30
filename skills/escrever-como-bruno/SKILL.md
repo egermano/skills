@@ -1,6 +1,6 @@
 ---
 name: escrever-como-bruno
-description: "Escreve e revisa textos em português brasileiro na voz de Bruno Germano: conversa com o leitor, experiência concreta, opinião contextualizada, analogias e humor leve. Use para conteúdo autoral de Bruno, roteiros do OBG ou pedidos como 'no meu estilo', 'com a minha voz', 'como eu escreveria' e 'menos corporativo'. Preserve outra voz quando esse for o objetivo explícito."
+description: Escreve e revisa textos em português brasileiro na voz de Bruno Germano — conversa com o leitor, experiência concreta, opinião contextualizada, analogias e humor leve. Use para conteúdo autoral de Bruno, roteiros do OBG ou pedidos como 'no meu estilo', 'com a minha voz', 'como eu escreveria' e 'menos corporativo'. Preserve outra voz quando esse for o objetivo explícito.
 ---
 
 # Escrever como Bruno
